@@ -1,6 +1,7 @@
 # INFO
-This document contains useful sources of information in English related to the AI industry. All the materials in this document serve two purposes:
+This document contains useful sources of information and notes in English related to the AI industry. All the materials in this document serve two purposes:
 1. Learn to speak English fluently for job interviews.
+2. Prepare for the working in top AI International Companies.
 2. Expand your horizons in the field of AI technologies as much as possible.
 
 # 1. YouTube Channels
@@ -41,3 +42,7 @@ This document contains useful sources of information in English related to the A
 
 # 3. Other
 1. developer-english-phrases [[GitHub](https://github.com/yexia553/developer-english-phrases)]
+2. [GitHub Trending](https://github.com/trending). It is very useful to learn popular repositories for search new ideas and technologies and perform a reverse engineering.
+3. [Sebastian Raschka Blog](https://sebastianraschka.com/)
+4. [Anthropic Research Papers](https://www.anthropic.com/research)
+5.  The Artificial Intelligence Show [[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-artificial-intelligence-show/id1548733275)]
